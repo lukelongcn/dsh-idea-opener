@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "在 IDEA 打开文件",
+    "description": "点击对话里的修改文件或交付文件时，直接用 JetBrains IDEA 打开，而不是打开内置代码查看器。"
+  }
+}

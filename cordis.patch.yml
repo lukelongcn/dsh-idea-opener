@@ -1,0 +1,7 @@
+# dsh-idea-opener bundle patch：向 profile 插入本插件的 Host 行。
+# Host 半注册 /idea-opener/open 与 /idea-opener/status 两个路由；
+# Client 半在页面里接管「修改的文件」卡片与交付文件卡片的点击。
+- insert:
+    - id: dsh-idea-opener
+      name: 'dsh-idea-opener'
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Open files in IDEA",
+    "description": "Clicking a changed or delivered file in the conversation opens it in JetBrains IDEA instead of the built-in code viewer."
+  }
+}

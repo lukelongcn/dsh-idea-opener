@@ -1,0 +1,38 @@
+{
+  "name": "dsh-idea-opener",
+  "version": "0.1.0",
+  "private": true,
+  "description": "在 DSH 对话中点击修改的文件或交付文件时，直接用 JetBrains IDEA 打开，而不是打开内置代码查看器。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-deliverables"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}

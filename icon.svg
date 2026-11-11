@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Open in IntelliJ IDEA">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1B1F27"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="13.5" fill="none" stroke="#2E3644"/>
+  <path d="M25 22 L13 32 L25 42" fill="none" stroke="#4FD1C5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 22 L51 32 L39 42" fill="none" stroke="#7CB7FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="3.4" fill="#F5D06F"/>
+</svg>
