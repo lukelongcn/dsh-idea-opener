@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Open files in IDEA",
+    "title": "dsh-idea-opener",
     "description": "Clicking a changed or delivered file in the conversation opens it in JetBrains IDEA instead of the built-in code viewer."
   }
 }
